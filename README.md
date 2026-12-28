@@ -13,7 +13,7 @@
 ### 1. DeepSeek 1214 全精度自部署 & 无审查满血版（Uncensored）
 - **`DeepSeek无审查（Vip专属）` — `deepseek-v4.1-flash-1214-uncensored`**
   - **核心特性**：**原生无审查满血权重**，彻底去除生硬说教与无故拒答限制，释放完整逻辑与文笔表现力。
-  - **适用场景**：SillyTavern（酒馆）沉浸式角色扮演（RP）、长篇小说与剧本创作、复杂文本深度分析与无限制推理。
+  - **适用场景**：SillyTavern（酒馆）沉浸式角色扮演（RP）、逆向工程、复杂文本深度分析与无限制推理。
 - **`DeepSeek自部署` — `deepseek-v4.1-flash-1214`**
   - **核心特性**：采用 **B300 服务器全精度自部署**，实测 **300+ TPS** 超高速流式输出，满血全精度不量化、不降智。
 
@@ -96,3 +96,4 @@ for chunk in resp:
 - **778api 唯一官方网站**：[https://778api.com](https://778api.com)
 - **778api 模型广场与全分组价格表**：[https://778api.com/pricing](https://778api.com/pricing)
 - **778api 在线网页聊天端**：[https://chat.778api.com](https://chat.778api.com)
+🐧交流群：1128577280
